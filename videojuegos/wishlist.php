@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayList</title>
+</head>
+
+<body>
+    <?php include("template/header.php"); ?>
+
+    <main>
+        <h1> Wishlist </h1>
+    </main>
+
+    <?php include("template/footer.php"); ?>
+</body>
+
+</html>
