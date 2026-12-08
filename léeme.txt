@@ -1,5 +1,7 @@
 Buenas, esta es la primera entrega de este proyecto.
 
-El puerto ha usar ha sido el 8080.
+El puerto a usar ha sido el 8080.
+
+Si hay algún problema le ruego que me comunique.
 
 Le deseo unas felices fiestas.
